@@ -36,16 +36,3 @@ It uses the "Trade Licence" product from Taludas' [Trade Licence](https://github
 ### <img src="./icons/industrial-site/freight_station/icon_import_freight_caoutchouc.png" width="32" /> Import Freight: Caoutchouc
 - Consumes <img src="./icons/industrial-site/freight_station/trade_licence.png" width="20" > Trade Licence and give 1 caoutchouc every 2 minutes
 ---
-
-### (Work In Progress) ⬇️
-### <img src="./icons/industrial-site/freight_station/icon_import_freight_coffee.png" width="32" /> Import Freight: Caoutchouc
-- Consumes <img src="./icons/industrial-site/freight_station/trade_licence.png" width="20"> Trade Licence and give 1 coffee every X minutes
----
-### <img src="./icons/industrial-site/freight_station/icon_import_freight_ethanol.png" width="32" /> Import Freight: Caoutchouc
-- Consumes <img src="./icons/industrial-site/freight_station/trade_licence.png" width="20"> Trade Licence and give 1 ethanol every X minutes
----
-### <img src="./icons/industrial-site/freight_station/icon_import_freight_felt.png" width="32" /> Import Freight: Caoutchouc
-- Consumes <img src="./icons/industrial-site/freight_station/trade_licence.png" width="20"> Trade Licence and give 1 felt every X minutes
----
-
-
