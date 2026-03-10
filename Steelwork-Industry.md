@@ -1,27 +1,20 @@
 # Industrial Site
+## <img src="./industrial-site/steel/icon_steel_company.png" width="25" /> Steel Company
+- The core of your industry. You can choose specific industrial policies, unlocking production chain or activate factories cycles. Can activate the following items:
+    - <img src="./industrial-site/steel/icon_research_beam.png" width="25" /> **"INDUSTRY EXPANSION: BEAMS"** 
 
-## <img src="./industrial-site/steel/icon_steel_0.png" width="32"/><img src="./industrial-site/steel/icon_beams_0.png" width="32" /> Steelwork Industry 
+- Company Items/Policies/Specialists
+    ## <img src="./industrial-site/steel/icon_research_beam.png" width="25" /> INDUSTRY EXPANSION: BEAMS
+    - A specific module dedicated to produce additionnal steel beam along the production building at the cost of the productivity.
 
-The Steelwork Industry comprises various specialised buildings:
+## <img src="./industrial-site/steel/icon_coal_storage_01.png" width="25" /> Ore Depot
+- Centralize the storage of ores for your industry. It is required by the Blast Furnace to operate.
 
-### <img src="./industrial-site/steel/icon_steelworks_company_v3.png" width="25" /> Steel Company
-- The Heart of your industry. You can build your modules direclty from this building. Can activate the following culturals set:
-    - <img src="./industrial-site/steel/icon_beams_3_0.png" width="25" /> **"BEAM PRODUCTION"** 
-    - <img src="./industrial-site/steel/icon_coke.png" width="25" /> **"COKE PRODUCTION"**
+## <img src="./industrial-site/steel/icon_blast_furnace.png" width="25" /> Blast Furnace
+- The production building. It needs to be connected to a road and railway network. Requires an ore depot to work.
 
-### <img src="./industrial-site/steel/icon_coal_storage.png" width="25" /> Coal Depot
-- The second most important building, you cannot start your industry without this.
+    ### Blast Furnace Module
+    - An external module dedicated to boost the production building. It does not require a road connection.
 
-### <img src="./industrial-site/steel/icon_steel_factory.png" width="25" /> Blast Furnace
-- The production building. It needs to be connected to a road and railway network. Requires a coal depot to work.
-
-### <img src="./industrial-site/steel/icon_steel_module.png" width="25" /> Blast Furnace Module
-- An external module dedicated to boost the production building. It does not require a road connection and allows item to be sloted in.
-
-### <img src="./industrial-site/steel/icon_steelbeam_foundry.png" width="25" /> Steel Beam Foundry
-- A specific module dedicated to produce additionnal steel beam along the production building at the cost of the productivity.
-- Require the <img src="./industrial-site/steel/icon_beams_3_0.png" width="25" /> **"BEAM PRODUCTION"** cultural set in the Steel Company.
-
-### <img src="./industrial-site/steel/icon_coke.png" width="25" /> Coke Foundry
-- A specific module dedicated to produce additionnal steel beam along the production building at the cost of the productivity.
-- Require the <img src="./industrial-site/steel/icon_coke.png" width="25" /> **"COKE PRODUCTION"** cultural set in the Steel Company.
+## <img src="./industrial-site/steel/icon_unload_freight_steel.png" width="25" /> Freight Unload Dock: Steel
+- A building mixed with the [Freight Station](./Freight-Station.md), it allows to unload the bulk steel produced by the Blast Furnace, providing the vanilla "steel" product with.
