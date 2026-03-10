@@ -1,84 +1,42 @@
 # Industrial Site
+## <img src="./industrial-site/textile/icon_textile_company.png" width="25" /> Textile Company
+- The core of your industry. You can choose specific industrial policies, unlocking production chain or activate factories cycles. Can activate the following items:
+    - <img src="./industrial-site/textile/icon_product.png" width="25" /> **"INDUSTRY EXPANSION: FABRIC"** 
+    - <img src="./industrial-site/textile/icon_worker.png" width="25" /> **"TEAM CHANGE"** 
 
-## <img src="./industrial-site/textile/icon_fabric.png" width="32"/> Textile Industry 
+- Company Items/Policies/Specialists
+    ## <img src="./industrial-site/textile/icon_product.png" width="25" /> INDUSTRY EXPANSION: FABRIC
+    - Weavers Depot will use now fabric instead of specific textile.
+    ## <img src="./industrial-site/textile/icon_worker.png" width="25" /> TEAM CHANGE
+    - The artisan workforce of all textile industries (spinning mills and weaver) will be replace with worker workforce. Maintenance costs raised by 100%.
 
-The Steelwork Industry comprises various specialised buildings:
+## <img src="./industrial-site/textile/icon_spinning_mill.png" width="25" /> Spinning Mill
+- The production building. It needs to be connected to a road and railway network. It will be more usefull if the <img src="./industrial-site/textile/icon_product.png" width="25" /> **"INDUSTRY EXPANSION: FABRIC"** is active.
+There is 5 types of spinning mills:
+    -  <img src="./industrial-site/textile/icon_textile_wool.png" width="25" /> **"Wool Fabric"**: produce 1t of Fabric with Wool.
+    - <img src="./industrial-site/textile/icon_textile_wool_2.png" width="25" /> **"Exotic Wool Fabric"**: produce 2t of Fabric with Alpaca Wool.
+    - <img src="./industrial-site/textile/icon_textile_felt.png" width="25" /> **"Felt Fabric"**: produce 3t of Fabric with Felt.
+    - <img src="./industrial-site/textile/icon_textile_cotton.png" width="25" /> **"Cotton Fabric"**: produce 4t of Fabric with Cotton.
+    - <img src="./industrial-site/textile/icon_textile_linen.png" width="25" /> **"Linen Fabric"**: produce 6t of Fabric with Linen.
+    
+    ### <img src="./industrial-site/icon_logistic_depot.png" width="25" /> Spinning Mill Depot
+    - This module is required by the Spinning Mill. It loads goods to allow production. There is a specific depot for each type of Spinning Mill.
 
-### <img src="./industrial-site/textile/icon_textile_company.png" width="25" /> Textile Company
-- The Heart of your industry. You can build your modules direclty from this building. Can activate the following culturals set:
-    -  <img src="./industrial-site/textile/icon_loom_2_0.png" width="25" /> **"INDUSTRIAL LOOMS"**
-    - <img src="./industrial-site/textile/icon_sheep_wool_0.png" width="25" /> **"SPINNING EXPERTISE"**
-    - <img src="./industrial-site/textile/icon_dissidents_0.png" width="25" /> **"URBAN FABRICS"**
-    - <img src="./industrial-site/textile/item_mannequin_0.png" width="25" /> **"HAUTE COUTURE"**
-    - <img src="./industrial-site/textile/icon_buff_dlc09_10_0.png" width="25" /> **"ADVERTISING CAMPAIGN"**
+    ### Spinning Mill Module
+    - An external module dedicated to boost the production building. It does not require a road connection.
 
-### <img src="./industrial-site/textile/icon_loom_1_0.png" width="25" /> Loom Factory
-- The second most important building, you cannot start your industry without this.
+## <img src="./industrial-site/textile/icon_weaver.png" width="25" /> Weaver
+- The production building. It needs to be connected to a road and railway network. If the <img src="./industrial-site/textile/icon_product.png" width="25" /> **"INDUSTRY EXPANSION: FABRIC"** is active, you can use Fabric as a unique textile input instead of all the "vanilla" textiles.
 
-### <img src="./industrial-site/textile/icon_fabric.png" width="25" /> Spinning Mill
-- The production building. It needs to be connected to a road. Requires a loom factory to work.
+    There is 4 types of Weaver:
+    -  <img src="./industrial-site/textile/icon_working_cloth_0.png" width="25" /> "Work Clothes"
+    - <img src="./industrial-site/textile/icon_bowler_hat_0.png" width="25" /> "Bowler Hat"
+    - <img src="./industrial-site/textile/icon_suits_0.png" width="25" /> "Suits"
+        - <img src="./industrial-site/textile/icon_suits_combined.png" width="25" /> *Mod Compatibility Note*: with the Suits from Jakob mods, it will produced **combined suits**
+    - <img src="./industrial-site/textile/icon_tapestries_0.png" width="25" /> "Tapestries"
 
-### <img src="./industrial-site/textile/icon_fabric_module.png" width="25" /> Spinning Mill Module
-- An external module dedicated to boost the production building. It does not require a road connection and allows item to be sloted in.
+    ### <img src="./industrial-site/icon_logistic_depot.png" width="25" /> Weaver Depot
+    - This module is required by the Weaver. It loads goods to allow production. There is a specific depot for each type of Weaver.
 
-### <img src="./industrial-site/textile/icon_working_cloth_0.png" width="25" /> Weaver: Work Clothes
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_sheep_wool_0.png" width="25" /> **"SPINNING EXPERTISE"** cultural set in the Textile Company.
-
-### <img src="./industrial-site/textile/icon_tapestries_0.png" width="25" /> Weaver: Tapestries
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_sheep_wool_0.png" width="25" /> **"SPINNING EXPERTISE"** cultural set in the Textile Company.
-
-### <img src="./industrial-site/textile/icon_fur_parka_0.png" width="25" /> Weaver: Parkas
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_sheep_wool_0.png" width="25" /> **"SPINNING EXPERTISE"** cultural set in the Textile Company.
-
-### <img src="./industrial-site/textile/icon_fur_coats_0.png" width="25" /> Weaver: Coats
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_dissidents_0.png" width="25" /> **"URBAN FABRICS"** cultural set in the Textile Company.
-
-### <img src="./industrial-site/textile/icon_suits_0.png" width="25" /> Weaver: Suits
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_dissidents_0.png" width="25" /> **"URBAN FABRICS"** cultural set in the Textile Company.
-- Note: with Jakob's suits mod, the building will produce "both" suits product, and the icon will be updated => <img src="./industrial-site/textile/icon_suits_combined.png" width="25" /> 
-
-### <img src="./industrial-site/textile/icon_bowler_hat_0.png" width="25" /> Weaver: Bombins
-
-- A specific production building. 
-- Require <img src="./industrial-site/textile/icon_dissidents_0.png" width="25" /> **"URBAN FABRICS"** cultural set in the Textile Company.
----
-## Cultural Sets
-
-### <img src="./industrial-site/textile/icon_loom_2_0.png" width="25" /> INDUSTRIAL LOOMS
-- Boost the productivity of textiles productions by 100%.
-
-### <img src="./industrial-site/textile/icon_sheep_wool_0.png" width="25" /> SPINNING EXPERTISE
-- A group of talented individuals dedicated to the processing of textile garments.
-- Allow the unlocking of basic weavers.
-
-### <img src="./industrial-site/textile/icon_dissidents_0.png" width="25" /> URBAN FABRICS
-- High activity in cities and city centres is encouraging many designers and stylists to revisit new clothing lines.
-- Allow the unlocking of advanced weavers.
-
-### <img src="./industrial-site/textile/item_mannequin_0.png" width="25" /> HAUTE COUTURE
-- Fashion designers are creating future collections, paving the way for a new field in textiles. 
-- For all weavers:
-    - Boost  productivity by 100%
-    - Gain 1 additionnal Coat every 3 cycles
-    - Gain 1 additionnal Suits every 4 cycles
-    - Gain 1 additionnal Bombins every 6 cycles
-    - Gain 1 additionnal Decorative Cloth every 4 cycles
-    - Maintenance cost is raised by 50%
-
-### <img src="./industrial-site/textile/icon_buff_dlc09_10_0.png" width="25" /> ADVERTISING CAMPAIGN
-
-- An advertising investment to promote the industry's textile products. Your residents will benefit from significant time savings, as they will no longer have to sew their own clothes.
-    - Reduces needs for Sewing Machine by 75%, reduces money gain by -15
-    - Raises needs for Work Clothes by 30%, raises money gain by 2
-    - Raises needs for Coats by 30%, raises money gain by 3
-    - Raises needs for Suits by 15%, raises money gain by 3
+    ### Weaver Module
+    - An external module dedicated to boost the production building. It does not require a road connection.
