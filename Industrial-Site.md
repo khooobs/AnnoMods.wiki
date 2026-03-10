@@ -26,24 +26,22 @@
   - **Logistic module**: -2 logistic maintenance
   - **Production extra module (DLC)**: Production rate x2 & Maintenance rate x2
 
-  In Anno 1800, we don’t have Energy or Logistic maintenance cost, so we cannot incorporate modules as it. 
-  We can eventually have:
-  - **Production module**: +50% production/consumption & +25% maintenance cost
-  - **Workforce effect (from a cultural set or building)**: -20% workforce maintenance
-  - **Energy module**: Build a specific industrial power plant to only allow - electricity on the industry
-  - **Logistic module**: Integrated warehouse for the industry
-  - **Production extra module**: Additional input from other items & Maintenance rate x2
+In Anno 1800, the mod will be based like this:
+- **Production module**: based on the farms mechanic design.
+- **Workforce module**: company buildings with custom policies to replace workforce or reduce it with raised maintenance costs
+- **Energy module**: <= Built in in the game, with the “Requires Electricity” or “Boosted by Electricity”. No need to change this.
+- **Logistic module**: logistics depots for loading goods, enabling factories to operate and, for certain industries, the transport of goods by rail.
+- **Production extra module (DLC)**: Production rate x2 & Maintenance rate -x2
 
-  We can also have factories that use few workforces, i.e. the main industry uses engineers, the modules uses workers, a specific module needs investors, etc.
+We can also have factories that use few workforces, i.e. the main industry uses engineers, the modules uses workers, a specific module needs investors, etc.
 </details>
 
 ### Mod Conception
 
-5 main sectors are concerned:
-1. [Steelwork](./Steelwork-Industry.md)
+Few sectors are concerned:
 1. [Textile](./Textile-Industry.md)
+1. [Brick](./Brick-Industry.md)
+1. [Steelwork](./Steelwork-Industry.md)
 1. [Chemical](./Chemical-Industry.md)
-1. [Weaponry](./Weaponry-Industry.md)
-1. [Heavy Industry (Mechanical / Production lines)](./Heavy-Industry.md).Perhaps it will be a “shared” industry to incorporate additional product recipes from other mods.
 
-Note: it is possible to have a dedicated agriculture mod (Agricultural-Site?), to regroup 3 farms in one and have larger fields or dedicated farming modules, + the tractor and the silo from DLCs.
+There is also some new [other industries](./Other-Industries.md).
