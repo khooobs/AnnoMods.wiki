@@ -1,6 +1,6 @@
 # Industrial Site
 
-## <img src="./industrial-site/icon_industry.png" width="32" /> Mod Overview
+## <img src="./icons/industrial-site/icon_industry.png" width="32" /> Mod Overview
 
   The mod objective of Industrial Sites for Anno 1800 is to introduce an existing concept from Anno 2205: production modules.
 
@@ -16,7 +16,7 @@
   You can build production building, and enhance the production with additional modules:
 
   <div style="text-align:center;">
-    <img src="./industrial-site/a2205.png" /> 
+    <img src="./icons/industrial-site/a2205.png" /> 
   </div>
 
   So, in Anno 2205 we can build:
