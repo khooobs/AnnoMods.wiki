@@ -36,6 +36,12 @@ We can also have factories that use few workforces, i.e. the main industry uses 
 
 <br>
 
+# Company and Items
+
+## How to use it
+
+In some industries, you can create companies and place items with special effects within them. To activate these effects, left-click on the item you wish to activate in the company's interfaceI. You will then hear an activation sound. To deactivate the effect, right-click on it again.
+
 # Textile Industry
 
 ## <img src="./icons/industrial-site/textile/icon_textile_company.png" width="25" /> Textile Company
