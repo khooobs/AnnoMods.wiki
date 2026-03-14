@@ -50,7 +50,7 @@ We can also have factories that use few workforces, i.e. the main industry uses 
        - The artisan workforce of all textile industries (spinning mills and weaver) will be replace with worker workforce. Maintenance costs raised by 100%.
 
 ## <img src="./icons/industrial-site/textile/icon_spinning_mill.png" width="25" /> Spinning Mill
-- The production building. It needs to be connected to a road and railway network. It will be more usefull if the <img src="./icons/industrial-site/textile/icon_product.png" width="25" /> **"Industry Expansion: Fabric"** is active.
+- The production building. It needs to be connected to a road. It will be more usefull if the <img src="./icons/industrial-site/textile/icon_product.png" width="25" /> **"Industry Expansion: Fabric"** is active.
 There is 5 types of spinning mills:
     -  <img src="./icons/industrial-site/textile/icon_textile_wool.png" width="25" /> **"Wool Fabric"**: produce 1t of Fabric with Wool.
     - <img src="./icons/industrial-site/textile/icon_textile_wool_2.png" width="25" /> **"Exotic Wool Fabric"**: produce 2t of Fabric with Alpaca Wool.
@@ -65,7 +65,7 @@ There is 5 types of spinning mills:
     - An external module dedicated to boost the production building. It does not require a road connection.
 
 ## <img src="./icons/industrial-site/textile/icon_weaver.png" width="25" /> Weaver
-- The production building. It needs to be connected to a road and railway network. If the <img src="./icons/industrial-site/textile/icon_product.png" width="25" /> **"Industry Expansion: Fabric"** is active, you can use Fabric as a unique textile input instead of all the "vanilla" textiles.
+- The production building. It needs to be connected to a road. If the <img src="./icons/industrial-site/textile/icon_product.png" width="25" /> **"Industry Expansion: Fabric"** is active, you can use Fabric as a unique textile input instead of all the "vanilla" textiles.
 
     There is 4 types of Weaver:
     -  <img src="./icons/industrial-site/textile/icon_working_cloth_0.png" width="25" /> "Work Clothes"
