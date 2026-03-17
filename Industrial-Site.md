@@ -28,7 +28,7 @@ In Anno 1800, the mod will be based like this:
 - **Production module**: based on the farms mechanic design.
 - **Workforce module**: company buildings with custom policies to replace workforce or reduce it with raised maintenance costs
 - **Energy module**: <= Built in in the game, with the “Requires Electricity” or “Boosted by Electricity”. No need to change this.
-- **Logistic module**: logistics depots for loading goods, enabling factories to operate and, for certain industries, the transport of goods by rail.
+- **Logistic module**: logistics depots for loading goods, enabling factories to operate and, for certain industries.
 - **Production extra module (DLC)**: Production rate x2 & Maintenance rate -x2
 
 We can also have factories that use few workforces, i.e. the main industry uses engineers, the modules uses workers, a specific module needs investors, etc.
@@ -64,7 +64,7 @@ There is 5 types of spinning mills:
     - <img src="./icons/industrial-site/textile/icon_textile_cotton.png" width="25" /> **"Cotton Fabric"**: produce 4t of Fabric with Cotton.
     - <img src="./icons/industrial-site/textile/icon_textile_linen.png" width="25" /> **"Linen Fabric"**: produce 6t of Fabric with Linen.
     
-    ### <img src="./icons/industrial-site/icon_logistic_depot.png" width="25" /> Spinning Mill Depot
+    ### <img src="./icons/industrial-site/textile/icon_textile_logistic_depot.png" width="25" /> Spinning Mill Depot
     - This module is required by the Spinning Mill. It loads goods to allow production. There is a specific depot for each type of Spinning Mill.
 
     ### Spinning Mill Module
@@ -80,7 +80,7 @@ There is 5 types of spinning mills:
         - <img src="./icons/industrial-site/textile/icon_suits_combined.png" width="25" /> *Mod Compatibility Note*: with the Suits from Jakob mods, it will produced **combined suits**
     - <img src="./icons/industrial-site/textile/icon_tapestries_0.png" width="25" /> "Tapestries"
 
-    ### <img src="./icons/industrial-site/icon_logistic_depot.png" width="25" /> Weaver Depot
+    ### <img src="./icons/industrial-site/textile/icon_textile_logistic_depot.png" width="25" /> Weaver Depot
     - This module is required by the Weaver. It loads goods to allow production. There is a specific depot for each type of Weaver.
 
     ### Weaver Module
@@ -125,13 +125,16 @@ There is 5 types of spinning mills:
 - Centralize the storage of ores for your industry. It is required by the Blast Furnace to operate.
 
 ## <img src="./icons/industrial-site/steel/icon_blast_furnace.png" width="25" /> Blast Furnace
-- The production building. It needs to be connected to a road and railway network. Requires an ore depot to work.
+- The production building. It needs to be connected to a road network. Requires an ore depot to work.
+
+    > ℹ️ Since 1.0.2, the Blast Furnace does not require any railway network requirement.
 
     ### Blast Furnace Module
     - An external module dedicated to boost the production building. It does not require a road connection.
 
 ## <img src="./icons/industrial-site/steel/icon_unload_freight_steel.png" width="25" /> Freight Unload Dock: Steel
-- A building mixed with the [Freight Station](./Freight-Station.md), it allows to unload the bulk steel produced by the Blast Furnace, providing the vanilla "steel" product with.
+    
+> ℹ️ Since 1.0.2, this building is no longer ‘accessible’ and no longer serves any useful purpose in the game.
 
 # Chemical Industry
 
@@ -147,7 +150,7 @@ There is 5 types of spinning mills:
     - Increased modules limit, maintenance costs. Reduces attractiveness.
 
 ## <img src="./icons/industrial-site/chemical/icon_chemical_plant_site.png" width="25" /> Chemical Plant Site
-- The production building. It needs to be connected to a road and railway network. There is 8 types of Chemical Plant Site:
+- The production building. It needs to be connected to a road. There is 8 types of Chemical Plant Site:
     -  <img src="./icons/industrial-site/chemical/icon_shampoo_0.png" width="25" /> **"Shampoo"**
     - <img src="./icons/industrial-site/chemical/icon_lemonade_0.png" width="25" /> **"Lemonade"**
     - <img src="./icons/industrial-site/chemical/icon_souvenir_0.png" width="25" /> **"Souvenir"**
@@ -157,10 +160,10 @@ There is 5 types of spinning mills:
     - <img src="./icons/industrial-site/chemical/icon_chemical_compound.png" width="25" /> **"Chemical Coumpound"**: New, added by the mod
     - <img src="./icons/industrial-site/chemical/icon_soda_2.png" width="25" /> **"Soda"**: ❗ *Mod Compatibility Note*: only available with the **Production Works** mod from Kurila.
     
-    ### <img src="./icons/industrial-site/icon_logistic_depot.png" width="25" /> Chemical Depot
+    ### <img src="./icons/industrial-site/chemical/icon_chemical_logistic_depot.png" width="25" /> Chemical Depot
     - This module is required by the Chemical Plant Site. It loads goods to allow production. There is a specific depot for each type of Chemical Plant Site.
     
-    ### <img src="./icons/industrial-site/icon_logistic_depot.png" width="25" /> Chemical Depot (only for Chemical Coumpound Plant)
+    ### <img src="./icons/industrial-site/chemical/icon_chemical_logistic_depot.png" width="25" /> Chemical Depot (only for Chemical Coumpound Plant)
     - This module is a specific module required by the Chemical Coumpound Plant Site. It needs to be connected to a railway network. 
 
     ### Chemical Module
@@ -231,7 +234,7 @@ This building allows you to export/import goods, and unloads goods for some of t
 
 It can also will be a replacement of the [Land Oil Depot](https://mod.io/g/anno-1800/m/land-oil-depot) mod.
 
-The [Steel Industry](#steel-industry) and [Chemical Industry](#chemical-industry) have buildings linked with this mod (i.e. unload depot).
+The [Chemical Industry](#chemical-industry) have buildings linked with this mod (i.e. unload depot).
 
 
 > ❗Warning: this submod is experimental and concerns rail logistics.
@@ -241,6 +244,8 @@ The [Steel Industry](#steel-industry) and [Chemical Industry](#chemical-industry
 > 🔍 Known Issues
 > - Connecting the railway line from the land oil depot to the oil harbour, the train may never appear. By disconnecting the buildings, the problem can be solved immediately.
 > - Building the depot near the port may also pose problems.
+
+> ℹ️ This mod act the same way than the Oil Land Depot, with some additions and features linked to the Foreign Trading Company.
 
 ## <img src="./icons/industrial-site/freight_station/icon_freight_licence.png" width="32" /> Freight Station Administration
 
