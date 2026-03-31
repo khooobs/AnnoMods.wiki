@@ -67,7 +67,7 @@ There is 5 types of spinning mills:
     ### <img src="./icons/industrial-site/textile/icon_textile_logistic_depot.png" width="25" /> Spinning Mill Depot
     - This module is required by the Spinning Mill. It loads goods to allow production. There is a specific depot for each type of Spinning Mill.
 
-    ### Spinning Mill Module
+    ### <img src="./icons/industrial-site/icon_module.png" width="25" />  Spinning Mill Module
     - An external module dedicated to boost the production building. It does not require a road connection.
 
 ## <img src="./icons/industrial-site/textile/icon_weaver.png" width="25" /> Weaver
@@ -83,7 +83,7 @@ There is 5 types of spinning mills:
     ### <img src="./icons/industrial-site/textile/icon_textile_logistic_depot.png" width="25" /> Weaver Depot
     - This module is required by the Weaver. It loads goods to allow production. There is a specific depot for each type of Weaver.
 
-    ### Weaver Module
+    ### <img src="./icons/industrial-site/icon_module.png" width="25" /> Weaver Module
     - An external module dedicated to boost the production building. It does not require a road connection.
 
 # Brick Industry
@@ -105,7 +105,7 @@ There is 5 types of spinning mills:
     ### <img src="./icons/industrial-site/icon_logistic_depot.png" width="25" /> Brick Depot
     - This module is required by the Brickworks. It loads goods to allow production.
 
-    ### Brick Kilns Module
+    ### <img src="./icons/industrial-site/icon_module.png" width="25" />  Brick Kilns Module
     - An external module dedicated to boost the production building. It does not require a road connection.
 
 ## <img src="./icons/industrial-site/brick/icon_clay.png" width="25" /> Large Clay Pit 
@@ -125,16 +125,17 @@ There is 5 types of spinning mills:
 - Centralize the storage of ores for your industry. It is required by the Blast Furnace to operate.
 
 ## <img src="./icons/industrial-site/steel/icon_blast_furnace.png" width="25" /> Blast Furnace
-- The production building. It needs to be connected to a road network. Requires an ore depot to work.
+- The production building. It needs to be connected to a road and railway network. Requires an ore depot to work.
 
-    > ℹ️ Since 1.0.2, the Blast Furnace does not require any railway network requirement.
+    > ℹ️ 1.1.1 version readded the railway mechanic system.
 
-    ### Blast Furnace Module
+    ### <img src="./icons/industrial-site/icon_module.png" width="25" />  Blast Furnace Module
     - An external module dedicated to boost the production building. It does not require a road connection.
 
-## <img src="./icons/industrial-site/steel/icon_unload_freight_steel.png" width="25" /> Freight Unload Dock: Steel
-    
-> ℹ️ Since 1.0.2, this building is no longer ‘accessible’ and no longer serves any useful purpose in the game.
+## <img src="./icons/industrial-site/steel/icon_warehouse_steel.png" width="25" /> Warehouse: Steel Sheets
+A building mixed with the [Freight Station](./Freight-Station.md), it allows to unload Steel Sheets produced by the Blast Furnace, providing the vanilla "steel" product with.
+
+> ℹ️ 1.1.1 version readded the railway mechanic system.
 
 # Chemical Industry
 
@@ -150,15 +151,20 @@ There is 5 types of spinning mills:
     - Increased modules limit, maintenance costs. Reduces attractiveness.
 
 ## <img src="./icons/industrial-site/chemical/icon_chemical_plant_site.png" width="25" /> Chemical Plant Site
-- The production building. It needs to be connected to a road. There is 8 types of Chemical Plant Site:
-    -  <img src="./icons/industrial-site/chemical/icon_shampoo_0.png" width="25" /> **"Shampoo"**
-    - <img src="./icons/industrial-site/chemical/icon_lemonade_0.png" width="25" /> **"Lemonade"**
-    - <img src="./icons/industrial-site/chemical/icon_souvenir_0.png" width="25" /> **"Souvenir"**
+- The production building. It needs to be connected to a road. There is 4 types of Chemical Plant:
     - <img src="./icons/industrial-site/chemical/icon_lacquer_0.png" width="25" /> **"Lacquer"**
     - <img src="./icons/industrial-site/chemical/icon_celluloid_0.png" width="25" /> **"Celluloid"**
     - <img src="./icons/industrial-site/chemical/icon_ethanol_0.png" width="25" /> **"Ethanol"**: New in Old World, added by the mod
     - <img src="./icons/industrial-site/chemical/icon_chemical_compound.png" width="25" /> **"Chemical Coumpound"**: New, added by the mod
-    - <img src="./icons/industrial-site/chemical/icon_soda_2.png" width="25" /> **"Soda"**: ❗ *Mod Compatibility Note*: only available with the **Production Works** mod from Kurila.
+    
+    > ℹ️ 1.1.1 version remove Shampoo, Lemonade, Souvenir and Soda as "chemical plant site".
+
+## <img src="./icons/industrial-site/chemical/icon_chemical_plant_site.png" width="25" /> Chemical Complex Site
+- An advanced version of a Chemical Plant. It needs to be connected to a road and railway network.
+    - <img src="./icons/industrial-site/chemical/icon_bulk_lacquer_01.png" width="25" /> **"Lacquer"**
+    - <img src="./icons/industrial-site/chemical/icon_bulk_celluloid_01.png" width="25" /> **"Celluloid"**
+    - <img src="./icons/industrial-site/chemical/icon_bulk_ethanol_01.png" width="25" /> **"Ethanol"**
+    - <img src="./icons/industrial-site/chemical/icon_bulk_chemicals_01.png" width="25" /> **"Chemical Coumpound"**
     
     ### <img src="./icons/industrial-site/chemical/icon_chemical_logistic_depot.png" width="25" /> Chemical Depot
     - This module is required by the Chemical Plant Site. It loads goods to allow production. There is a specific depot for each type of Chemical Plant Site.
@@ -166,8 +172,19 @@ There is 5 types of spinning mills:
     ### <img src="./icons/industrial-site/chemical/icon_chemical_logistic_depot.png" width="25" /> Chemical Depot (only for Chemical Coumpound Plant)
     - This module is a specific module required by the Chemical Coumpound Plant Site. It needs to be connected to a railway network. 
 
-    ### Chemical Module
+    ### <img src="./icons/industrial-site/icon_module.png" width="25" /> Chemical Module
     - An external module dedicated to boost the production building. It does not require a road connection.
+
+    > ℹ️ Chemical Complexes have their own modules, which are larger than Chemical Plants.
+
+    ### <img src="./icons/industrial-site/chemical/icon_modular_factory_infotip.png" width="25" />  Other
+
+    Small modular factories. Same mechanics as the '[Industrial Cities](https://mod.io/g/anno-1800/m/jakob-industrial-cities#description)' mod. 
+
+    -  <img src="./icons/industrial-site/chemical/icon_shampoo_half.png" width="25" /> **"Shampoo"**
+    - <img src="./icons/industrial-site/chemical/icon_lemonade_half.png" width="25" /> **"Lemonade"**
+    - <img src="./icons/industrial-site/chemical/icon_souvenir_half.png" width="25" /> **"Souvenir"**
+    - <img src="./icons/industrial-site/chemical/icon_soda_half.png" width="25" /> **"Soda"**: ❗ *Mod Compatibility Note*: only available with the **Production Works** mod from Kurila.
 
 # Others Industries
 
